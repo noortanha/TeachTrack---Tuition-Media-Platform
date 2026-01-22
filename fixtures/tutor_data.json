@@ -1,0 +1,44 @@
+[
+  {
+    "model": "users.customuser",
+    "pk": 1,
+    "fields": {
+      "email": "student1@example.com",
+      "phone": "01711111111",
+      "address": "Dhaka, Bangladesh",
+      "is_student": true,
+      "is_tutor": false,
+      "joined_at": "2025-12-06T23:30:00Z",
+      "password": "pbkdf2_sha256$260000$randomsalt$hashedpassword"
+    }
+  },
+  {
+    "model": "users.customuser",
+    "pk": 2,
+    "fields": {
+      "email": "tutor1@example.com",
+      "phone": "01811111111",
+      "address": "Chattogram, Bangladesh",
+      "is_student": false,
+      "is_tutor": true,
+      "joined_at": "2025-12-06T23:35:00Z",
+      "password": "pbkdf2_sha256$260000$randomsalt$hashedpassword"
+    }
+  },
+  {
+    "model": "users.studentprofile",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "class_level": "10th Grade"
+    }
+  },
+  {
+    "model": "users.tutorprofile",
+    "pk": 1,
+    "fields": {
+      "user": 2,
+      "subjects": "Math, Physics"
+    }
+  }
+]
